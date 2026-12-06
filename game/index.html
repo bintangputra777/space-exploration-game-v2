@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PARALLAX: Triangulate 30 Worlds Across 6 Star Systems</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">
+    <div class="brand-mark">◎</div>
+    <div>
+      <h1>PARALLAX</h1>
+      <p class="tagline">Triangulate <strong>30 worlds</strong> across <strong>6 star systems</strong> — the universe is not empty. The map is.</p>
+    </div>
+  </div>
+  <div id="resources"></div>
+</header>
+
+<div id="subbar">
+  <span id="ship-status"></span>
+  <div id="sys-chips"></div>
+  <div class="subbar-btns">
+    <button id="mute-btn" data-action="mute">🔊 Sound on</button>
+    <button data-action="restart">↺ Restart</button>
+  </div>
+</div>
+
+<main id="stage">
+  <div id="chart-wrap">
+    <canvas id="chart" width="1400" height="780"></canvas>
+    <div id="banner"></div>
+    <div id="panel" style="display:none"></div>
+    <div id="card-overlay" style="display:none"></div>
+  </div>
+  <aside id="card"></aside>
+</main>
+
+<div id="ticker"></div>
+<div id="notice" style="display:none"></div>
+<nav id="actions"></nav>
+
+<footer>
+  PARALLAX: Triangulate 30 Worlds · Survey ship <em>The Wayfarer</em> · 6 star systems · 30 destinations · 6 hidden worlds · 57-entry discovery log · 10 medals · 8 upgrades
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
